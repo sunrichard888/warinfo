@@ -25,7 +25,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_ce616f8b797872137af9cee75490b160 {
+                #map_24e087b99f78e77315f57c63e5f9f56e {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -44,7 +44,7 @@
         Global Conflict Heatmap - Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)
         </h3>
         <p align="center" style="font-size:12px; margin:5px;">
-        Last Updated: 2026-12-18 19:37:49
+        Last Updated: 2026-12-18 23:29:38
         </p>
         <div style="position: fixed; bottom: 50px; left: 50px; width: 200px; background-color: white; 
                     border: 2px solid grey; z-index:9999; font-size:14px; padding: 10px;">
@@ -153,14 +153,14 @@
         </script>
     
     
-            <div class="folium-map" id="map_ce616f8b797872137af9cee75490b160" ></div>
+            <div class="folium-map" id="map_24e087b99f78e77315f57c63e5f9f56e" ></div>
         
 </body>
 <script>
     
     
-            var map_ce616f8b797872137af9cee75490b160 = L.map(
-                "map_ce616f8b797872137af9cee75490b160",
+            var map_24e087b99f78e77315f57c63e5f9f56e = L.map(
+                "map_24e087b99f78e77315f57c63e5f9f56e",
                 {
                     center: [20.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -174,187 +174,187 @@
 
         
     
-            var tile_layer_669c2dd11985dc2a74d1b8506cc6eeab = L.tileLayer(
+            var tile_layer_fbdea0083014700ac371a8b725b6dab7 = L.tileLayer(
                 "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
                 {"attribution": "Map tiles by CartoDB, under CC BY 3.0. Data by OpenStreetMap, under ODbL.", "detectRetina": false, "maxNativeZoom": 20, "maxZoom": 20, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abcd", "tms": false}
             );
         
     
-            tile_layer_669c2dd11985dc2a74d1b8506cc6eeab.addTo(map_ce616f8b797872137af9cee75490b160);
+            tile_layer_fbdea0083014700ac371a8b725b6dab7.addTo(map_24e087b99f78e77315f57c63e5f9f56e);
         
     
-            var heat_map_36bf861ccefbe7b7ae0994afd792ae31 = L.heatLayer(
+            var heat_map_0da430afe8625081086da0062cbd78e6 = L.heatLayer(
                 [[48.3794, 31.1656, 95], [31.3547, 34.3088, 92], [32.4279, 53.688, 45], [12.8628, 30.2176, 85], [21.9162, 95.956, 80], [31.0461, 34.8516, 90], [15.5527, 48.5164, 70], [5.1521, 46.1996, 60]],
                 {"blur": 15, "gradient": {"0.0": "#00FF00", "0.3": "#FFFF00", "0.6": "#FFA500", "0.8": "#FF4500", "1.0": "#FF0000"}, "maxZoom": 18, "minOpacity": 0.5, "radius": 25}
             );
         
     
-            heat_map_36bf861ccefbe7b7ae0994afd792ae31.addTo(map_ce616f8b797872137af9cee75490b160);
+            heat_map_0da430afe8625081086da0062cbd78e6.addTo(map_24e087b99f78e77315f57c63e5f9f56e);
         
     
-            var circle_marker_c0e748c62020f7f15fbaf9527d28cfa1 = L.circleMarker(
+            var circle_marker_c4c959198ead81804e5aa962197a4a96 = L.circleMarker(
                 [48.3794, 31.1656],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
-            ).addTo(map_ce616f8b797872137af9cee75490b160);
+            ).addTo(map_24e087b99f78e77315f57c63e5f9f56e);
         
     
-        var popup_f96ee34f805454ac7cc3a040a2c3352c = L.popup({"maxWidth": 300});
+        var popup_750cb74121202c83e4d7986b5dc519a3 = L.popup({"maxWidth": 300});
 
         
             
-                var html_9ae23d829ab722a1f87309e6899607ef = $(`<div id="html_9ae23d829ab722a1f87309e6899607ef" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; font-size: 12px;">                 <h4>Ukraine</h4>                 <p><strong>Conflict Intensity:</strong> 95/100</p>                 <p><strong>Events (Last 7 days):</strong> 1</p>                 <p><strong>Type:</strong> International War</p>                 <p><em>Data Source: Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)</em></p>             </div>             </div>`)[0];
-                popup_f96ee34f805454ac7cc3a040a2c3352c.setContent(html_9ae23d829ab722a1f87309e6899607ef);
+                var html_572d5ff4735fa55bf27fff4d0bc9e2cf = $(`<div id="html_572d5ff4735fa55bf27fff4d0bc9e2cf" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; font-size: 12px;">                 <h4>Ukraine</h4>                 <p><strong>Conflict Intensity:</strong> 95/100</p>                 <p><strong>Events (Last 7 days):</strong> 1</p>                 <p><strong>Type:</strong> International War</p>                 <p><em>Data Source: Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)</em></p>             </div>             </div>`)[0];
+                popup_750cb74121202c83e4d7986b5dc519a3.setContent(html_572d5ff4735fa55bf27fff4d0bc9e2cf);
             
         
 
-        circle_marker_c0e748c62020f7f15fbaf9527d28cfa1.bindPopup(popup_f96ee34f805454ac7cc3a040a2c3352c)
+        circle_marker_c4c959198ead81804e5aa962197a4a96.bindPopup(popup_750cb74121202c83e4d7986b5dc519a3)
         ;
 
         
     
     
-            var circle_marker_c543f0fe13a125d1f6eebd36bb10a30b = L.circleMarker(
+            var circle_marker_0795bc28898fc0762d405b9a691b3dcc = L.circleMarker(
                 [31.3547, 34.3088],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
-            ).addTo(map_ce616f8b797872137af9cee75490b160);
+            ).addTo(map_24e087b99f78e77315f57c63e5f9f56e);
         
     
-        var popup_1f2a444b03ee4df421e007e786953017 = L.popup({"maxWidth": 300});
+        var popup_2c2babc1145826677bd73a0d8d2ed140 = L.popup({"maxWidth": 300});
 
         
             
-                var html_cf12ac79abf60c25d59a6502fe3936bc = $(`<div id="html_cf12ac79abf60c25d59a6502fe3936bc" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; font-size: 12px;">                 <h4>Gaza</h4>                 <p><strong>Conflict Intensity:</strong> 92/100</p>                 <p><strong>Events (Last 7 days):</strong> 1</p>                 <p><strong>Type:</strong> Regional Conflict</p>                 <p><em>Data Source: Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)</em></p>             </div>             </div>`)[0];
-                popup_1f2a444b03ee4df421e007e786953017.setContent(html_cf12ac79abf60c25d59a6502fe3936bc);
+                var html_83f5d2413e41fdbf0c5e467646a93f11 = $(`<div id="html_83f5d2413e41fdbf0c5e467646a93f11" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; font-size: 12px;">                 <h4>Gaza</h4>                 <p><strong>Conflict Intensity:</strong> 92/100</p>                 <p><strong>Events (Last 7 days):</strong> 1</p>                 <p><strong>Type:</strong> Regional Conflict</p>                 <p><em>Data Source: Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)</em></p>             </div>             </div>`)[0];
+                popup_2c2babc1145826677bd73a0d8d2ed140.setContent(html_83f5d2413e41fdbf0c5e467646a93f11);
             
         
 
-        circle_marker_c543f0fe13a125d1f6eebd36bb10a30b.bindPopup(popup_1f2a444b03ee4df421e007e786953017)
+        circle_marker_0795bc28898fc0762d405b9a691b3dcc.bindPopup(popup_2c2babc1145826677bd73a0d8d2ed140)
         ;
 
         
     
     
-            var circle_marker_37fee7238db8c1134fcaf7733da0c8af = L.circleMarker(
+            var circle_marker_8d462035c42a341388b8e0aa98c3733e = L.circleMarker(
                 [32.4279, 53.688],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
-            ).addTo(map_ce616f8b797872137af9cee75490b160);
+            ).addTo(map_24e087b99f78e77315f57c63e5f9f56e);
         
     
-        var popup_84ab61af611feb12a497f794dc13c8e2 = L.popup({"maxWidth": 300});
+        var popup_a46ead405ddfbb08840b3aec34755a31 = L.popup({"maxWidth": 300});
 
         
             
-                var html_91053168c21b8fd0763898d77d5cd73b = $(`<div id="html_91053168c21b8fd0763898d77d5cd73b" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; font-size: 12px;">                 <h4>Iran</h4>                 <p><strong>Conflict Intensity:</strong> 45/100</p>                 <p><strong>Events (Last 7 days):</strong> 1</p>                 <p><strong>Type:</strong> Diplomatic Tensions</p>                 <p><em>Data Source: Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)</em></p>             </div>             </div>`)[0];
-                popup_84ab61af611feb12a497f794dc13c8e2.setContent(html_91053168c21b8fd0763898d77d5cd73b);
+                var html_f80890aedbe9e399729e39695f567fb0 = $(`<div id="html_f80890aedbe9e399729e39695f567fb0" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; font-size: 12px;">                 <h4>Iran</h4>                 <p><strong>Conflict Intensity:</strong> 45/100</p>                 <p><strong>Events (Last 7 days):</strong> 1</p>                 <p><strong>Type:</strong> Diplomatic Tensions</p>                 <p><em>Data Source: Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)</em></p>             </div>             </div>`)[0];
+                popup_a46ead405ddfbb08840b3aec34755a31.setContent(html_f80890aedbe9e399729e39695f567fb0);
             
         
 
-        circle_marker_37fee7238db8c1134fcaf7733da0c8af.bindPopup(popup_84ab61af611feb12a497f794dc13c8e2)
+        circle_marker_8d462035c42a341388b8e0aa98c3733e.bindPopup(popup_a46ead405ddfbb08840b3aec34755a31)
         ;
 
         
     
     
-            var circle_marker_7e169cd0d28f78bf6e18a4802e2d3cb0 = L.circleMarker(
+            var circle_marker_5c02925bbbbaf0698581d731a6404b3e = L.circleMarker(
                 [12.8628, 30.2176],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
-            ).addTo(map_ce616f8b797872137af9cee75490b160);
+            ).addTo(map_24e087b99f78e77315f57c63e5f9f56e);
         
     
-        var popup_3548792b338e6552ad6f99822fdc46a8 = L.popup({"maxWidth": 300});
+        var popup_27182b637ed95f0d647d3e913be0edc4 = L.popup({"maxWidth": 300});
 
         
             
-                var html_9381a73c64085bdfc518fc75814789ec = $(`<div id="html_9381a73c64085bdfc518fc75814789ec" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; font-size: 12px;">                 <h4>Sudan</h4>                 <p><strong>Conflict Intensity:</strong> 85/100</p>                 <p><strong>Events (Last 7 days):</strong> 1</p>                 <p><strong>Type:</strong> Civil War</p>                 <p><em>Data Source: Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)</em></p>             </div>             </div>`)[0];
-                popup_3548792b338e6552ad6f99822fdc46a8.setContent(html_9381a73c64085bdfc518fc75814789ec);
+                var html_b313c1bef06bb7fc4ce7b0701f84c363 = $(`<div id="html_b313c1bef06bb7fc4ce7b0701f84c363" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; font-size: 12px;">                 <h4>Sudan</h4>                 <p><strong>Conflict Intensity:</strong> 85/100</p>                 <p><strong>Events (Last 7 days):</strong> 1</p>                 <p><strong>Type:</strong> Civil War</p>                 <p><em>Data Source: Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)</em></p>             </div>             </div>`)[0];
+                popup_27182b637ed95f0d647d3e913be0edc4.setContent(html_b313c1bef06bb7fc4ce7b0701f84c363);
             
         
 
-        circle_marker_7e169cd0d28f78bf6e18a4802e2d3cb0.bindPopup(popup_3548792b338e6552ad6f99822fdc46a8)
+        circle_marker_5c02925bbbbaf0698581d731a6404b3e.bindPopup(popup_27182b637ed95f0d647d3e913be0edc4)
         ;
 
         
     
     
-            var circle_marker_328a55e4e903ed0f8491d58e6b24eedb = L.circleMarker(
+            var circle_marker_070fcbeb7ab5e8e2752fee0c898b4588 = L.circleMarker(
                 [21.9162, 95.956],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
-            ).addTo(map_ce616f8b797872137af9cee75490b160);
+            ).addTo(map_24e087b99f78e77315f57c63e5f9f56e);
         
     
-        var popup_d8940558a5b11ebb69f7854455627bce = L.popup({"maxWidth": 300});
+        var popup_dad9da09024d114482ee7146be46aa24 = L.popup({"maxWidth": 300});
 
         
             
-                var html_fcf0a3867c143420e4a08acd0ca6e7db = $(`<div id="html_fcf0a3867c143420e4a08acd0ca6e7db" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; font-size: 12px;">                 <h4>Myanmar</h4>                 <p><strong>Conflict Intensity:</strong> 80/100</p>                 <p><strong>Events (Last 7 days):</strong> 1</p>                 <p><strong>Type:</strong> Civil War</p>                 <p><em>Data Source: Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)</em></p>             </div>             </div>`)[0];
-                popup_d8940558a5b11ebb69f7854455627bce.setContent(html_fcf0a3867c143420e4a08acd0ca6e7db);
+                var html_d539b60a104f9efc7e51453f589d1751 = $(`<div id="html_d539b60a104f9efc7e51453f589d1751" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; font-size: 12px;">                 <h4>Myanmar</h4>                 <p><strong>Conflict Intensity:</strong> 80/100</p>                 <p><strong>Events (Last 7 days):</strong> 1</p>                 <p><strong>Type:</strong> Civil War</p>                 <p><em>Data Source: Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)</em></p>             </div>             </div>`)[0];
+                popup_dad9da09024d114482ee7146be46aa24.setContent(html_d539b60a104f9efc7e51453f589d1751);
             
         
 
-        circle_marker_328a55e4e903ed0f8491d58e6b24eedb.bindPopup(popup_d8940558a5b11ebb69f7854455627bce)
+        circle_marker_070fcbeb7ab5e8e2752fee0c898b4588.bindPopup(popup_dad9da09024d114482ee7146be46aa24)
         ;
 
         
     
     
-            var circle_marker_3e8dbd400cf175e6ed2bbe45b9cd7962 = L.circleMarker(
+            var circle_marker_910cda9c8d6ef977d821502e212c77e1 = L.circleMarker(
                 [31.0461, 34.8516],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
-            ).addTo(map_ce616f8b797872137af9cee75490b160);
+            ).addTo(map_24e087b99f78e77315f57c63e5f9f56e);
         
     
-        var popup_d10e19f231ce50eabf3025ad80798e84 = L.popup({"maxWidth": 300});
+        var popup_9ef820fc765eedab62114f9e800b1f54 = L.popup({"maxWidth": 300});
 
         
             
-                var html_74ecef044f0517d88d74537ed094f1c8 = $(`<div id="html_74ecef044f0517d88d74537ed094f1c8" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; font-size: 12px;">                 <h4>Israel</h4>                 <p><strong>Conflict Intensity:</strong> 90/100</p>                 <p><strong>Events (Last 7 days):</strong> 1</p>                 <p><strong>Type:</strong> Regional Conflict</p>                 <p><em>Data Source: Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)</em></p>             </div>             </div>`)[0];
-                popup_d10e19f231ce50eabf3025ad80798e84.setContent(html_74ecef044f0517d88d74537ed094f1c8);
+                var html_51f990ae51235355e13f5066893a3f9f = $(`<div id="html_51f990ae51235355e13f5066893a3f9f" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; font-size: 12px;">                 <h4>Israel</h4>                 <p><strong>Conflict Intensity:</strong> 90/100</p>                 <p><strong>Events (Last 7 days):</strong> 1</p>                 <p><strong>Type:</strong> Regional Conflict</p>                 <p><em>Data Source: Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)</em></p>             </div>             </div>`)[0];
+                popup_9ef820fc765eedab62114f9e800b1f54.setContent(html_51f990ae51235355e13f5066893a3f9f);
             
         
 
-        circle_marker_3e8dbd400cf175e6ed2bbe45b9cd7962.bindPopup(popup_d10e19f231ce50eabf3025ad80798e84)
+        circle_marker_910cda9c8d6ef977d821502e212c77e1.bindPopup(popup_9ef820fc765eedab62114f9e800b1f54)
         ;
 
         
     
     
-            var circle_marker_c12a263f683bd1a2f45dafdf0602d1d5 = L.circleMarker(
+            var circle_marker_57cf1d26bcf96f21c8ea5d7eb64aabfb = L.circleMarker(
                 [15.5527, 48.5164],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
-            ).addTo(map_ce616f8b797872137af9cee75490b160);
+            ).addTo(map_24e087b99f78e77315f57c63e5f9f56e);
         
     
-        var popup_a5514f02ee57fe73501b98a6b30a2bca = L.popup({"maxWidth": 300});
+        var popup_7b6e1a4b8b746df9c6a69b1d6ff3632b = L.popup({"maxWidth": 300});
 
         
             
-                var html_8f1980c6c3a5e9edb3b1190b04d73bfe = $(`<div id="html_8f1980c6c3a5e9edb3b1190b04d73bfe" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; font-size: 12px;">                 <h4>Yemen</h4>                 <p><strong>Conflict Intensity:</strong> 70/100</p>                 <p><strong>Events (Last 7 days):</strong> 1</p>                 <p><strong>Type:</strong> Civil War</p>                 <p><em>Data Source: Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)</em></p>             </div>             </div>`)[0];
-                popup_a5514f02ee57fe73501b98a6b30a2bca.setContent(html_8f1980c6c3a5e9edb3b1190b04d73bfe);
+                var html_142ef1ed70e36e2a19c27e2236b6fce5 = $(`<div id="html_142ef1ed70e36e2a19c27e2236b6fce5" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; font-size: 12px;">                 <h4>Yemen</h4>                 <p><strong>Conflict Intensity:</strong> 70/100</p>                 <p><strong>Events (Last 7 days):</strong> 1</p>                 <p><strong>Type:</strong> Civil War</p>                 <p><em>Data Source: Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)</em></p>             </div>             </div>`)[0];
+                popup_7b6e1a4b8b746df9c6a69b1d6ff3632b.setContent(html_142ef1ed70e36e2a19c27e2236b6fce5);
             
         
 
-        circle_marker_c12a263f683bd1a2f45dafdf0602d1d5.bindPopup(popup_a5514f02ee57fe73501b98a6b30a2bca)
+        circle_marker_57cf1d26bcf96f21c8ea5d7eb64aabfb.bindPopup(popup_7b6e1a4b8b746df9c6a69b1d6ff3632b)
         ;
 
         
     
     
-            var circle_marker_d2cfc67cfe4c15be2f83d26f4ac01308 = L.circleMarker(
+            var circle_marker_2d02d676a1a3a1bc5300dec76becb0ed = L.circleMarker(
                 [5.1521, 46.1996],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
-            ).addTo(map_ce616f8b797872137af9cee75490b160);
+            ).addTo(map_24e087b99f78e77315f57c63e5f9f56e);
         
     
-        var popup_e92aa3cd2bf5e56944be033649972d9f = L.popup({"maxWidth": 300});
+        var popup_24c35c75180a1febc95629c7ae3d27f7 = L.popup({"maxWidth": 300});
 
         
             
-                var html_b81487341675af848e72eebfbe810a3d = $(`<div id="html_b81487341675af848e72eebfbe810a3d" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; font-size: 12px;">                 <h4>Somalia</h4>                 <p><strong>Conflict Intensity:</strong> 60/100</p>                 <p><strong>Events (Last 7 days):</strong> 1</p>                 <p><strong>Type:</strong> Insurgency</p>                 <p><em>Data Source: Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)</em></p>             </div>             </div>`)[0];
-                popup_e92aa3cd2bf5e56944be033649972d9f.setContent(html_b81487341675af848e72eebfbe810a3d);
+                var html_37e0bc4d00998316855e9040c75eee4d = $(`<div id="html_37e0bc4d00998316855e9040c75eee4d" style="width: 100.0%; height: 100.0%;">             <div style="font-family: Arial, sans-serif; font-size: 12px;">                 <h4>Somalia</h4>                 <p><strong>Conflict Intensity:</strong> 60/100</p>                 <p><strong>Events (Last 7 days):</strong> 1</p>                 <p><strong>Type:</strong> Insurgency</p>                 <p><em>Data Source: Real-time Global Conflict Data (Enhanced with GDELT + Verified Sources)</em></p>             </div>             </div>`)[0];
+                popup_24c35c75180a1febc95629c7ae3d27f7.setContent(html_37e0bc4d00998316855e9040c75eee4d);
             
         
 
-        circle_marker_d2cfc67cfe4c15be2f83d26f4ac01308.bindPopup(popup_e92aa3cd2bf5e56944be033649972d9f)
+        circle_marker_2d02d676a1a3a1bc5300dec76becb0ed.bindPopup(popup_24c35c75180a1febc95629c7ae3d27f7)
         ;
 
         
